@@ -1,0 +1,5 @@
+case,load_factor,num_query,hit_ratio,query_dist,linear_ms,quad_ms,overflow_ms,linear_total_probes,quad_total_probes,overflow_total_probes,linear_ins_probes,linear_qry_probes,quad_ins_probes,quad_qry_probes,overflow_ins_probes,overflow_qry_probes
+t22_low_zipf,0.1,200000,1.0,zipf,27.01,26.26,26.53,206357,206368,796855,5291,201066,5296,201072,176993,619862
+t22_low_uniform,0.1,200000,0.5,uniform,29.78,28.59,60.02,222785,222882,16833056,5291,217494,5296,217586,176993,16656063
+t22_mid_uniform,0.5,100000,0.5,uniform,19.32,17.81,1235.09,238220,220666,554048586,37339,200881,36200,184466,57822387,496226199
+t22_high_miss,0.9,100000,0.0,uniform,42.92,29.88,6376.4,4677541,1386024,2790942740,235415,4442126,132783,1253241,370087430,2420855310

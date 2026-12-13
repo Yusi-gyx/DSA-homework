@@ -1,0 +1,4 @@
+case,avg_len,str_repeat,bad_ms,good_ms,bad_avg_probes,good_avg_probes
+t24b_len_x1,9.4,1,1929.72,7.43,11841.84,1.02
+t24b_len_x20,188.0,20,483.2,51.45,2596.76,1.03
+t24b_len_x50,470.1,50,26.61,117.55,13.87,1.03

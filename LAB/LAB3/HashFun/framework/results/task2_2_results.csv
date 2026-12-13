@@ -1,0 +1,5 @@
+case,num_insert,num_query,hit_ratio,query_dist,table_size,load_factor,linear_ms,quad_ms,overflow_ms,linear_ins_probes,quad_ins_probes,overflow_ins_probes,linear_qry_probes,quad_qry_probes,overflow_qry_probes,overflow_used
+t22_low_zipf,5002,200000,1.0,zipf,50023,0.1,26.01,25.98,27.05,1.06,1.06,35.38,1.01,1.01,3.1,586
+t22_low_uniform,5002,200000,0.5,uniform,50023,0.1,27.56,26.27,58.91,1.06,1.06,35.38,1.09,1.09,83.28,586
+t22_mid_uniform,25011,100000,0.5,uniform,50023,0.5,18.35,18.38,1459.78,1.49,1.45,2311.88,2.01,1.84,4962.26,10751
+t22_high_miss,45020,100000,0.0,uniform,50023,0.9,42.5,29.2,6035.83,5.23,2.95,8220.51,44.42,12.53,24208.55,27204
